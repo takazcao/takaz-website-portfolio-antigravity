@@ -1,0 +1,41 @@
+:root {
+  /* Colors - Dark Theme Only */
+  --bg-color: #09090b;
+  --surface-color: #18181b;
+  --text-primary: #fafafa;
+  --text-secondary: #a1a1aa;
+  --accent-color: #38bdf8;
+  --border-color: #27272a;
+
+  --glass-bg: rgba(9, 9, 11, 0.6);
+  --glass-border: rgba(255, 255, 255, 0.05);
+
+  /* Typography */
+  --font-primary: "Inter", sans-serif;
+
+  /* Font Scale */
+  --fs-hero: clamp(3rem, 8vw, 6rem);
+  --fs-h1: clamp(2.5rem, 5vw, 4.5rem);
+  --fs-h2: clamp(2rem, 4vw, 3rem);
+  --fs-h3: 1.5rem;
+  --fs-body: 1.125rem;
+  --fs-caption: 0.875rem;
+
+  /* Spacing */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 2rem;
+  --space-lg: 4rem;
+  --space-xl: 8rem;
+
+  /* Header/Layout */
+  --header-height: 80px;
+  --max-width: 1200px;
+
+  /* Utilities */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+
+  --ease-out-expo: cubic-bezier(0.19, 1, 0.22, 1);
+}

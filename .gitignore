@@ -1,0 +1,23 @@
+# System Files
+.DS_Store
+Thumbs.db
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Node (If you ever add package.json)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build Outputs (If you ever add a build step)
+dist/
+out/
+build/
+.cache/

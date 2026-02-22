@@ -1,0 +1,72 @@
+:root {
+  /* Color Palette - Dark Theme */
+  --bg-base: #09090b; /* Deep Zinc / Pitch Black */
+  --surface-card: #18181b; /* Zinc 900 */
+  --surface-glass: rgba(24, 24, 27, 0.5);
+
+  --text-primary: #fafafa; /* Zinc 50 */
+  --text-secondary: #a1a1aa; /* Zinc 400 */
+
+  --accent-blue: #3b82f6; /* Electric Blue */
+  --accent-purple: #8b5cf6; /* Vivid Purple */
+
+  --border-color: #27272a; /* Zinc 800 */
+  --glow-color: rgba(59, 130, 246, 0.15);
+
+  /* Typography */
+  --font-display: "Outfit", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  /* Spacing & Layout */
+  --container-width: 1200px;
+  --section-padding: 8rem 0;
+  --gap-sm: 1rem;
+  --gap-md: 2rem;
+  --gap-lg: 4rem;
+}
+
+body {
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 1.125rem; /* 18px Base */
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  cursor: none; /* For Custom Cursor */
+}
+
+/* Typography Scales (Using clamp for responsiveness) */
+h1,
+.title-display {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 8vw, 5rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+h2,
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+  font-weight: 500;
+}
+
+.text-secondary {
+  color: var(--text-secondary);
+}
+
+::selection {
+  background-color: var(--accent-blue);
+  color: #fff;
+}

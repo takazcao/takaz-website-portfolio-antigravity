@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Takaz | Available for new opportunities</title>
+    <meta
+      name="description"
+      content="Personal portfolio of Takaz. Design, development, and new opportunities."
+    />
+
+    <!-- Fonts: Outfit (Display) & Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Outfit:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+
+    <!-- Splitting.js CSS for text animations -->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/splitting/dist/splitting.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/splitting/dist/splitting-cells.css"
+    />
+
+    <!-- Lenis for smooth scroll (init via JS) -->
+    <style>
+      html.lenis,
+      html.lenis body {
+        height: auto;
+      }
+      .lenis.lenis-smooth {
+        scroll-behavior: auto !important;
+      }
+      .lenis.lenis-smooth [data-lenis-prevent] {
+        overscroll-behavior: contain;
+      }
+      .lenis.lenis-stopped {
+        overflow: hidden;
+      }
+      .lenis.lenis-smooth iframe {
+        pointer-events: none;
+      }
+    </style>
+  </head>
+  <body class="dark-theme">
+    <!-- Custom Cursor elements -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Dynamic Header Component -->
+    <div id="header-placeholder"></div>
+
+    <main id="smooth-wrapper">
+      <div id="smooth-content">
+        <!-- Home / Hero Section -->
+        <section id="hero" class="hero-section">
+          <div class="aurora-bg"></div>
+          <div class="hero-content">
+            <p class="availability-badge">Available for new opportunities</p>
+            <h1 class="split-text title-display" data-splitting>Takaz</h1>
+          </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+          <div class="container relative">
+            <h2 class="section-title reveal-text">Projects</h2>
+
+            <div class="projects-grid">
+              <!-- Project 1 -->
+              <article
+                class="project-card"
+                data-tilt
+                data-tilt-max="5"
+                data-tilt-speed="400"
+                data-tilt-glare
+                data-tilt-max-glare="0.1"
+              >
+                <div class="project-info">
+                  <span class="project-client">Vietnam Airlines</span>
+                  <h3 class="project-title">VNA Internet Booking (IBE)</h3>
+                  <a
+                    href="project-detail.html"
+                    class="project-link magnetic-item"
+                    target="_blank"
+                    >View Case Study<span class="icon">↗</span></a
+                  >
+                </div>
+                <div class="project-visual">
+                  <img
+                    src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&q=80&w=800"
+                    alt="VNA IBE Preview"
+                    class="project-img"
+                  />
+                </div>
+              </article>
+
+              <!-- Project 2 -->
+              <article
+                class="project-card"
+                data-tilt
+                data-tilt-max="5"
+                data-tilt-speed="400"
+                data-tilt-glare
+                data-tilt-max-glare="0.1"
+              >
+                <div class="project-info">
+                  <span class="project-client">Vietnam Airlines</span>
+                  <h3 class="project-title">VNA Helpdesk</h3>
+                  <a
+                    href="project-detail.html"
+                    class="project-link magnetic-item"
+                    target="_blank"
+                    >View Case Study<span class="icon">↗</span></a
+                  >
+                </div>
+                <div class="project-visual">
+                  <img
+                    src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800"
+                    alt="VNA Helpdesk Preview"
+                    class="project-img"
+                  />
+                </div>
+              </article>
+            </div>
+
+            <div style="text-align: center; margin-top: 4rem">
+              <a
+                href="projects.html"
+                class="magnetic-item"
+                style="
+                  display: inline-block;
+                  padding: 1rem 2rem;
+                  border: 1px solid var(--border-color);
+                  border-radius: 999px;
+                  color: var(--text-primary);
+                  text-decoration: none;
+                  font-weight: 500;
+                  transition: border-color 0.3s;
+                  pointer-events: auto;
+                "
+              >
+                View All Projects <span class="icon">→</span>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- Dynamic Footer Component -->
+        <div id="footer-placeholder"></div>
+      </div>
+    </main>
+
+    <!-- Scripts (CDNs) -->
+    <!-- GSAP Core & Plugins -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <!-- Splitting.js for Text Splits -->
+    <script src="https://unpkg.com/splitting/dist/splitting.min.js"></script>
+
+    <!-- Lenis Smooth Scroll -->
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+
+    <!-- Vanilla Tilt for 3D Cards -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+
+    <!-- Particles.js for Footer Background -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+    <!-- Custom Scripts -->
+    <script src="js/components.js"></script>
+    <script src="js/transitions.js"></script>
+    <script src="js/cursor.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
